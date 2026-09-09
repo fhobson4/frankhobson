@@ -55,6 +55,11 @@
       "worksFor": [
         {
           "@type": "Organization",
+          "name": "Mountain View Surgery",
+          "sameAs": "https://www.mountainviewsurgery.com"
+        },
+        {
+          "@type": "Organization",
           "name": "UCLA Undergraduate Admission",
           "sameAs": "https://admission.ucla.edu"
         },
@@ -62,6 +67,11 @@
           "@type": "Organization",
           "name": "YFU Argentina (Youth For Understanding)",
           "sameAs": "https://yfu.org.ar"
+        },
+        {
+          "@type": "Organization",
+          "name": "Evan Low for Congress",
+          "sameAs": "https://ballotpedia.org/California's_16th_Congressional_District_election,_2024"
         },
         {
           "@type": "Organization",
@@ -116,8 +126,8 @@
         <main>
           <section id="about">
             <h2>About Me</h2>
-            <p>I am a quantitative analyst with training in applied mathematics and political science from UCLA. My work focuses on forecasting under uncertainty, building scalable operational systems, and translating complex data into strategic insights for diverse stakeholders. I have recently been experimenting extensively with AI agents like Gemini 3.5 Flash and Claude Opus 4.6 in Google Antigravity to build new games and tools to share with the world.</p>
-            <p>With experience spanning climate consulting at Clark Street Associates, NGO alliance development in Argentina, and large-scale program operations at UCLA, I combine rigorous mathematical modeling with policy analysis. I am passionate about leveraging  data systems to solve today's challenges, and believe that AI is the power tool to do so quickly and efficiently.</p>
+            <p>I am a quantitative analyst with training in applied mathematics and political science from UCLA. My work focuses on forecasting under uncertainty, building scalable operational systems, and translating complex data into strategic insights for diverse stakeholders. I have recently been experimenting extensively with AI agents like Gemini 3.5-3.8 Flash and Claude Opus 4.6 in Google Antigravity to build new games and tools to share with the world.</p>
+            <p>My expertise is in business development and operations. With experience spanning climate consulting at Clark Street Associates, NGO alliance development in Argentina, and large-scale program operations at UCLA, I combine rigorous mathematical modeling with policy analysis. I am passionate about leveraging  data systems to solve today's challenges, and believe that AI is the power tool to do so quickly and efficiently.</p>
             <p>In my spare time, besides developing new tools to share, I also care for my dog Libby and have recently done several car repairs (engine drive belt replacement, gasket cover replacement, + more) with Dad in the driveway. For sport, I joined Quadball in my third year at UCLA, and I am continuing to play now with the Silicon Valley Vipers!</p>
             <p><strong>Skills & Technologies:</strong> Antigravity/Codex, Python, R, SQL, Excel/Sheets, C++, JavaScript, Spanish</p>
           </section>
@@ -131,6 +141,15 @@
           <section id="work">
             <h2>Work Experience</h2>
             
+            <article>
+              <h3>Business Development Analyst — Mountain View Surgery</h3>
+              <p><em>Mountain View, CA | Jul 2026 - Present</em></p>
+              <ul>
+                <li>Optimized clinical documentation workflows in Epic Ambulatory, accelerating physician note-writing speed for two surgeons using standardized modular SmartPhrases.</li>
+                <li>Evaluated prospective service vendors and authored executive financial return projections presented to MVS surgical leadership and vendor partners.</li>
+              </ul>
+              <p><small>Tags: Epic Ambulatory, Business Development, Financial Modeling, Healthcare Operations, Vendor Evaluation, Clinical Workflow</small></p>
+            </article>
             <article>
               <h3>Cub Tours Executive Coordinator — UCLA Undergraduate Admission</h3>
               <p><em>Los Angeles, CA | Mar 2025 - May 2026</em></p>
@@ -151,6 +170,17 @@
                 <li>Worked in a Spanish-speaking environment; achieved advanced Spanish proficiency.</li>
               </ul>
               <p><small>Tags: Spanish, Strategic Partnerships, Operations Manuals, NGO Consulting, Policy Writing</small></p>
+            </article>
+            <article>
+              <h3>Policy and Remote Teams Co-Lead — Evan Low for Congress</h3>
+              <p><em>San Jose, CA (Hybrid) | Jul 2024 - Nov 2024</em></p>
+              <ul>
+                <li>Analyzed district policy priorities and anticipated attendee inquiries to formulate comprehensive candidate town hall Q&A briefing materials.</li>
+                <li>Co-led remote volunteer and intern teams, organizing and facilitating recurring virtual phone banking sessions across the Summer and Fall.</li>
+                <li>Directly engaged 400+ district voters through in-person field canvassing and door-to-door outreach in CA-16.</li>
+                <li>Staffed 3 in-person candidate events, coordinating on-the-ground attendee logistics and voter check-ins.</li>
+              </ul>
+              <p><small>Tags: Policy Research, Team Leadership, Voter Outreach, Campaign Operations, Public Affairs</small></p>
             </article>
             <article>
               <h3>Cub Tours Training and Recruitment Chair — UCLA Undergraduate Admission</h3>
@@ -191,6 +221,34 @@
               <p><small>Technologies: Python, Streamlit, Machine Learning, GDELT API, V-Dem Database, Predictive Modeling</small></p>
               <p><a href="https://frankhobson.github.io/elections/">View Live Project</a></p>
               <p><a href="https://github.com/frankhobson/elections">Source Code</a></p>
+            </article>
+            <article>
+              <h3>QuadTactics (Interactive Playbook & Tactical Animator for US Quadball)</h3>
+              <p>A tactical diagramming and animation suite for US Quadball coaches and teams. Features regulation pitch geometry with hoop heights and zone boundaries, official player role positioning with headband color schemes, multi-snapshot play sequencing, 60 FPS interpolated animation playback, drawing annotation tools, and zero-backend URL and JSON play sharing.</p>
+              <p><small>Technologies: React 19, TypeScript, Tailwind CSS, Zustand, HTML5 Canvas, LZ-String</small></p>
+              
+              
+            </article>
+            <article>
+              <h3>Hunt Below (Tactical WWII Pacific Submarine Simulation)</h3>
+              <p>A tactical submarine combat simulator built in Godot Engine. Features realistic hydrodynamic ballast and propulsion modeling, passive and active sonar acoustic propagation, procedural convoy generation, periscope optical targeting with Torpedo Data Computer (TDC) mechanics, and immersive crew management.</p>
+              <p><small>Technologies: Godot Engine 4, GDScript, Hydrodynamic Physics, Acoustic Sonar Sim, Procedural Generation</small></p>
+              
+              
+            </article>
+            <article>
+              <h3>Intransitive—Rock Paper Scissors 2 (A Strategic Version of the Classic Game)</h3>
+              <p>Inspired by the YouTuber @webgoatguy's board game rendition of Rock Paper Scissors, I set out to build an engine to play against. After developing a list of endgame tablebases for positions with few pieces (see Syzygy tablebase for reference), I had the AI use self-play on over 200 million positions to tune its parameters using backward retrograde induction. The engine runs using both C++ and Python, featuring a NNUE neural network for real-time board evaluation and play.</p>
+              <p><small>Technologies: Python, C++, WebAssembly, NNUE Neural Networks, Retrograde Induction, Vanilla JS</small></p>
+              
+              
+            </article>
+            <article>
+              <h3>Piano Transcriber (AI Audio-to-Sheet Music Transcription & Waterfall Visualizer)</h3>
+              <p>An automated audio-to-piano transcription and interactive visualizer pipeline. Utilizes neural audio source separation and pitch detection models (Demucs and ByteDance Piano Transcription) to convert YouTube videos or audio recordings into MIDI, paired with a real-time Synthesia-style waterfall piano canvas player and sheet music export.</p>
+              <p><small>Technologies: Python, FastAPI, PyTorch, Demucs, Librosa, Web Audio API, HTML5 Canvas</small></p>
+              
+              
             </article>
           </section>
 

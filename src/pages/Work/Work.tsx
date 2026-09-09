@@ -19,7 +19,7 @@ export const Work: React.FC = () => {
           <span className={styles.sectionLabel}>Career Timeline</span>
           <h1 className={styles.title}>Work Experience</h1>
           <p className={styles.subtitle}>
-            A chronological overview of my professional path, core technologies, and key achievements.
+            A chronological overview of my professional path and key achievements.
           </p>
         </div>
       </header>

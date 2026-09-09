@@ -36,5 +36,77 @@
     "iconName": "Globe",
     "imageUrl": "election.png",
     "lastUpdated": "07/2026"
+  },
+  {
+    "id": "quadtactics",
+    "title": "QuadTactics",
+    "subtitle": "Interactive Playbook & Tactical Animator for US Quadball",
+    "description": "A tactical diagramming and animation suite for US Quadball coaches and teams. Features regulation pitch geometry with hoop heights and zone boundaries, official player role positioning with headband color schemes, multi-snapshot play sequencing, 60 FPS interpolated animation playback, drawing annotation tools, and zero-backend URL and JSON play sharing.",
+    "techStack": [
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zustand",
+      "HTML5 Canvas",
+      "LZ-String"
+    ],
+    "status": "wip",
+    "iconName": "Shield",
+    "imageUrl": "QuadTactics.png",
+    "lastUpdated": "09/2026"
+  },
+  {
+    "id": "hunt-below",
+    "title": "Hunt Below",
+    "subtitle": "Tactical WWII Pacific Submarine Simulation",
+    "description": "A tactical submarine combat simulator built in Godot Engine. Features realistic hydrodynamic ballast and propulsion modeling, passive and active sonar acoustic propagation, procedural convoy generation, periscope optical targeting with Torpedo Data Computer (TDC) mechanics, and immersive crew management.",
+    "techStack": [
+      "Godot Engine 4",
+      "GDScript",
+      "Hydrodynamic Physics",
+      "Acoustic Sonar Sim",
+      "Procedural Generation"
+    ],
+    "status": "wip",
+    "iconName": "Compass",
+    "imageUrl": "HuntBelow.png",
+    "lastUpdated": "09/2026"
+  },
+  {
+    "id": "rock-paper-scissors-2",
+    "title": "Intransitive—Rock Paper Scissors 2",
+    "subtitle": "A Strategic Version of the Classic Game",
+    "description": "Inspired by the YouTuber @webgoatguy's board game rendition of Rock Paper Scissors, I set out to build an engine to play against. After developing a list of endgame tablebases for positions with few pieces (see Syzygy tablebase for reference), I had the AI use self-play on over 200 million positions to tune its parameters using backward retrograde induction. The engine runs using both C++ and Python, featuring a NNUE neural network for real-time board evaluation and play.",
+    "techStack": [
+      "Python",
+      "C++",
+      "WebAssembly",
+      "NNUE Neural Networks",
+      "Retrograde Induction",
+      "Vanilla JS"
+    ],
+    "status": "wip",
+    "iconName": "Bot",
+    "imageUrl": "RockPaperScissors2.png",
+    "lastUpdated": "09/2026"
+  },
+  {
+    "id": "piano-transcriber",
+    "title": "Piano Transcriber",
+    "subtitle": "AI Audio-to-Sheet Music Transcription & Waterfall Visualizer",
+    "description": "An automated audio-to-piano transcription and interactive visualizer pipeline. Utilizes neural audio source separation and pitch detection models (Demucs and ByteDance Piano Transcription) to convert YouTube videos or audio recordings into MIDI, paired with a real-time Synthesia-style waterfall piano canvas player and sheet music export.",
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "PyTorch",
+      "Demucs",
+      "Librosa",
+      "Web Audio API",
+      "HTML5 Canvas"
+    ],
+    "status": "wip",
+    "iconName": "Music",
+    "imageUrl": "PianoTranscriber.png",
+    "lastUpdated": "09/2026"
   }
 ]

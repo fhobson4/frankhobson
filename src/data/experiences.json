@@ -1,5 +1,25 @@
 [
   {
+    "id": "exp-mvs",
+    "role": "Business Development Analyst",
+    "company": "Mountain View Surgery",
+    "location": "Mountain View, CA",
+    "dates": "Jul 2026 - Present",
+    "description": [
+      "Optimized clinical documentation workflows in Epic Ambulatory, accelerating physician note-writing speed for two surgeons using standardized modular SmartPhrases.",
+      "Evaluated prospective service vendors and authored executive financial return projections presented to MVS surgical leadership and vendor partners."
+    ],
+    "tags": [
+      "Epic Ambulatory",
+      "Business Development",
+      "Financial Modeling",
+      "Healthcare Operations",
+      "Vendor Evaluation",
+      "Clinical Workflow"
+    ],
+    "link": "https://www.mountainviewsurgery.com"
+  },
+  {
     "id": "exp-1",
     "role": "Cub Tours Executive Coordinator",
     "company": "UCLA Undergraduate Admission",
@@ -39,6 +59,27 @@
       "Policy Writing"
     ],
     "link": "https://yfu.org.ar"
+  },
+  {
+    "id": "exp-evanlow",
+    "role": "Policy and Remote Teams Co-Lead",
+    "company": "Evan Low for Congress",
+    "location": "San Jose, CA (Hybrid)",
+    "dates": "Jul 2024 - Nov 2024",
+    "description": [
+      "Analyzed district policy priorities and anticipated attendee inquiries to formulate comprehensive candidate town hall Q&A briefing materials.",
+      "Co-led remote volunteer and intern teams, organizing and facilitating recurring virtual phone banking sessions across the Summer and Fall.",
+      "Directly engaged 400+ district voters through in-person field canvassing and door-to-door outreach in CA-16.",
+      "Staffed 3 in-person candidate events, coordinating on-the-ground attendee logistics and voter check-ins."
+    ],
+    "tags": [
+      "Policy Research",
+      "Team Leadership",
+      "Voter Outreach",
+      "Campaign Operations",
+      "Public Affairs"
+    ],
+    "link": "https://ballotpedia.org/California's_16th_Congressional_District_election,_2024"
   },
   {
     "id": "exp-3",
